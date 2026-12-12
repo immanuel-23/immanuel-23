@@ -1,34 +1,84 @@
-- 👋 Hi, I’m @immanuel-23
-- 👀 Skill :Advance Java,Junit,Design Patterns, Solid Principles,JavaScript,Spring MVC,Hibernate
+# 👋 Hi, I'm Immanuel Nadar
 
-<!---
-immanuel-23/immanuel-23 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+### Java Backend Engineer | Microservices | System Design | AI-Assisted Engineering
+
+I'm a Software Engineer with **4+ years of experience** building enterprise-grade applications, backend services, and scalable microservice architectures.
+
+I enjoy designing reusable backend components, developing RESTful APIs, improving application performance, and exploring how AI-powered development tools can accelerate software engineering.
+
+### 🚀 Technical Skills
+
+**Backend Development**
+- Java 8 – Java 25
+- Spring Boot, Spring MVC
+- Microservices Architecture
+- REST APIs, SOAP Web Services
+- Hibernate, JPA
+- Design Patterns, SOLID Principles
+- JUnit, Unit Testing
+
+**Messaging & Data**
+- Apache Kafka
+- Redis & Caching
+- PostgreSQL, Oracle, MySQL
+- SQL & Database Design
+
+**Frontend Development**
+- Angular 15+
+- JavaScript, TypeScript
+- Micro-Frontend Architecture
+- HTML5, CSS3
+
+**Cloud, DevOps & Application Servers**
+- Red Hat OpenShift
+- Microsoft Azure (exposure)
+- IBM WebSphere
+- Apache Tomcat
+- Git, Maven, Postman
+- JMeter
+
+**AI-Assisted Development**
+- Cursor AI
+- Google Antigravity
+- AI-assisted code generation and refactoring
+- Architecture analysis and engineering automation
+- Knowledge-driven development workflows
+
+### 🧠 Featured Engineering Project
+
+**ADCB Collection Digital Twin**
+
+Designed and developed a local engineering knowledge and architecture visualization platform to improve understanding of a large enterprise microservices ecosystem.
+
+Key capabilities:
+- Automated codebase scanning and project inventory.
+- Microservices architecture visualization.
+- API Explorer and dependency mapping.
+- Sequence Diagram Explorer for understanding service interactions.
+- Knowledge extraction and dependency analysis.
+- AI-ready engineering knowledge to support Cursor-based development.
+- Improved development efficiency and reduced repetitive codebase exploration.
+
+**Tech:** React, TypeScript, Node.js, Express, React Flow, Java ecosystem analysis.
+
+### 📊 GitHub Statistics
+
 <p align="center">
-  <img 
-       src="https://github-readme-stats.vercel.app/api/top-langs?username=immanuel-23&layout=compact&hide=html&theme=gotham" 
-       alt="Immanuel most used languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=immanuel-23&show_icons=true&theme=gotham&hide_border=true" alt="GitHub Statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=immanuel-23&layout=compact&theme=gotham&hide_border=true" alt="Top Languages" />
 </p>
 
+### 🛠️ Technologies & Tools
 
 <p align="center">
-  <img 
-       src="https://github-readme-stats.vercel.app/api?username=immanuel-23&show_icons=true&theme=gotham" 
-       alt="Immanuel's statistics" />
+  <img src="https://skillicons.dev/icons?i=java,spring,hibernate,js,ts,angular,react,nodejs,postgres,mysql,redis,kafka,git,github,linux,azure,aws,docker,postman,idea,vscode" />
 </p>
 
-<p align="center">Technologies and Tools</p>
+### 📫 Connect With Me
 
-<p align="center"> <a href="https://www.rust-lang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a>
-  <a href="" target="_blank" rel="noreferrer">  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original-wordmark.svg" alt="springboot" width="40" height="40"/> </a><a href="" target="_blank" rel="noreferrer"> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer">
-  <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/> </a>
-  <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-plain.svg" alt="" width="40" height="40"/> </a><a href="" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bash/bash-original.svg" alt="bash" width="40" height="40"/> </a><a href="" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a>
-   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <a href="https://www.linux.org/" target="_blank" rel="noreferrer">
- <a href="https://www.rust-lang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rust/rust-plain.svg" alt="rust" width="40" height="40"/> </a> 
- <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> 
-</p>
+- GitHub: [@immanuel-23](https://github.com/immanuel-23)
+- LinkedIn: [Connect with me on LinkedIn](https://www.linkedin.com/)
 
+---
 
-
+⭐ Always learning, building, and exploring better ways to engineer scalable software systems.
